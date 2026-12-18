@@ -8,8 +8,8 @@ class Parcel:
         self.parcel_id = parcel_id #přiřazené číslo zásilky 
         self.parcel_type = parcel_type #velikst zásilky s,m,l,xl     
         self.region = region #města, kam zásilky mohou jet              
-        self.created_at = created_at #čas, kdy zásilka přišla do skladu       
-        self.damaged = damaged #označení poškozeného obalu>vyřazení an stanici příjem           
+        self.created_at = created_at #čas, kdy zásilka byla přijmuta na skladě       
+        self.damaged = damaged #označení poškozeného obalu>vyřadí se na stanici příjem            
         self.label_readable = label_readable #označení pro nečitelný štítek>vyřadí se na stanici skener 
 
         self.gate = None #brána odkud zásilka odchází        
